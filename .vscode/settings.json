@@ -1,0 +1,21 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/bartu/AppData/Local/Programs/Python/Python313/python.exe",
+  "python.analysis.extraPaths": [
+    "C:/Users/bartu/AppData/Local/Programs/Python/Python313/Lib/site-packages"
+  ],
+
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}

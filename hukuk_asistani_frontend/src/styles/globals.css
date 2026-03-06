@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+
+  /* Scrollbar stillemesi */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-anthracite-300 dark:bg-navy-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-anthracite-400 dark:bg-navy-600;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-navy-600 hover:bg-navy-700 text-white font-medium py-2 px-4 rounded-lg
+           transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-anthracite-100 hover:bg-anthracite-200 dark:bg-navy-800 dark:hover:bg-navy-700
+           text-anthracite-800 dark:text-anthracite-100 font-medium py-2 px-4 rounded-lg
+           transition-colors duration-200;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg
+           transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white dark:bg-navy-800 rounded-xl shadow-sm border border-anthracite-200
+           dark:border-navy-700 p-4;
+  }
+
+  .input-field {
+    @apply w-full bg-anthracite-50 dark:bg-navy-900 border border-anthracite-200
+           dark:border-navy-700 rounded-lg px-4 py-2.5 text-anthracite-800
+           dark:text-anthracite-100 placeholder:text-anthracite-400
+           focus:outline-none focus:ring-2 focus:ring-navy-600 dark:focus:ring-navy-400
+           transition-all duration-200;
+  }
+}

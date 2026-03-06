@@ -1,0 +1,17 @@
+# Hukuk Asistanı — Backend
+venv/
+__pycache__/
+*.pyc
+.env
+app/db/chroma_store/*
+!app/db/chroma_store/.gitkeep
+app/db/sessions/*
+!app/db/sessions/.gitkeep
+uploads/
+logs/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+dist/
+build/

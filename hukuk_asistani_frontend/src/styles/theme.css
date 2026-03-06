@@ -1,0 +1,40 @@
+:root {
+  /* ─── Marka Renkleri ─────────────────── */
+  --color-primary: #1e3a5f;
+  --color-primary-hover: #162d4a;
+  --color-primary-light: #eef2ff;
+
+  /* ─── Metin ─────────────────────────── */
+  --color-text: #343a40;
+  --color-text-secondary: #495057;
+  --color-text-muted: #868e96;
+
+  /* ─── Arka Plan ─────────────────────── */
+  --color-bg: #f8f9fa;
+  --color-bg-card: #ffffff;
+  --color-bg-sidebar: #0f2035;
+
+  /* ─── Durum ─────────────────────────── */
+  --color-success: #2d6a4f;
+  --color-warning: #b5451b;
+  --color-info: #1d4e89;
+  --color-citation: #6b4f00;
+
+  /* ─── Boyutlar ──────────────────────── */
+  --sidebar-width: 320px;
+  --header-height: 56px;
+  --input-height: 56px;
+
+  /* ─── Geçiş ─────────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+}
+
+.dark {
+  --color-text: #f1f3f5;
+  --color-text-secondary: #dee2e6;
+  --color-text-muted: #adb5bd;
+  --color-bg: #0a1628;
+  --color-bg-card: #0f2035;
+  --color-bg-sidebar: #0a1628;
+}
